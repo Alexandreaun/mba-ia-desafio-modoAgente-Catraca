@@ -15,7 +15,7 @@ Gera especificações técnicas prontas para implementação com base no PRD do 
 2. `plan.md` - Plano de implementação (fases e passos)
 
 **Local do output:** `docs/<feature-id>-<kebab-name>/spec.md` e `docs/<feature-id>-<kebab-name>/plan.md`
-- O `<kebab-name>` é derivado do nome da feature na Seção 6 do PRD (minúsculas, espaços → hífens, caracteres especiais removidos). Exemplo: `F03. Video Upload` → `docs/F03-video-upload/`.
+- O `<kebab-name>` é derivado do nome da feature na Seção 6 do PRD (minúsculas, espaços → hífens, caracteres especiais removidos). Exemplo: `F03. Vitrine de Eventos` → `docs/F03-vitrine-de-eventos/`.
 
 ---
 
